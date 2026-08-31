@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" width="100%" />
+<img src="./ghost_byte_banner.jpg" width="100%" />
 
 # 👻 Ghost Byte // Developer Profile
 
