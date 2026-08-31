@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./ghost_byte_banner.jpg" width="100%" />
-
-<br>
+<img src="./assets/banner.png" width="100%" />
 
 # 👻 Ghost Byte // Developer Profile
 
@@ -10,7 +8,6 @@
 
 </div>
 
----
 
 ## 👋 About Me
 
@@ -20,14 +17,12 @@ I'm a Python developer passionate about building software, automation tools, and
 
 Currently learning, creating, and improving every day to turn ideas into real projects.
 
----
 
-## 🐍 Current Focus
+<h2 align="center">⚡ My Skills</h2>
 
-Python Development  
-Software Projects  
-Automation Tools  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,python,html,css&theme=dark" />
+</p>
 
----
 
 <div align="center">
